@@ -1,0 +1,5 @@
+﻿Source repository: https://github.com/77aravind/DCR-Project.git
+Source commit: 3812f55e836f8d2c670798a65d1d5518094aac27
+Extraction date: 2026-12-09 22:09:21 +05:30
+Extraction method: shallow clone; selective copy; source files not rewritten.
+Original GitHub repository modified: No

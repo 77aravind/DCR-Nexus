@@ -1,0 +1,61 @@
+{
+  "model_name": "dcr_nexus_classification_base",
+  "version": "v1",
+  "task": "classification",
+  "algorithm": "HistGradientBoostingClassifier",
+  "feature_cols": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "num_cols": [
+    "SeniorCitizen",
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "cat_cols": [
+    "gender",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod"
+  ],
+  "threshold": 0.30500000000000005,
+  "positive_label": 1,
+  "metrics": {
+    "roc_auc": 0.8366348911105944,
+    "tuned_f1": 0.6404494382022472,
+    "tuned_precision": 0.5523255813953488,
+    "tuned_recall": 0.7620320855614974,
+    "default_threshold": 0.5
+  },
+  "train_rows": 5634,
+  "test_rows": 1409
+}

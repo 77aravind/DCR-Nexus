@@ -1,0 +1,31 @@
+{
+  "model_name": "dcr_nexus_forecast_base",
+  "task": "forecasting",
+  "algorithm": "xgboost_regressor",
+  "freq": "D",
+  "val_cutoff": "2017-07-16",
+  "target_col": "sales",
+  "feature_cols": [
+    "store_nbr",
+    "family_code",
+    "onpromotion",
+    "day_of_week",
+    "day_of_month",
+    "month",
+    "is_weekend",
+    "lag_1",
+    "lag_7",
+    "lag_14",
+    "lag_28",
+    "roll_mean_7",
+    "roll_std_7",
+    "roll_mean_28",
+    "roll_std_28"
+  ],
+  "metrics": {
+    "baseline_lag7_mae": 85.01623828060232,
+    "baseline_lag7_rmse": 310.95123267425987,
+    "val_mae": 60.25705494730802,
+    "val_rmse": 205.14310510458918
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "model_name": "dcr_nexus_clustering_base",
+  "version": "v1",
+  "task": "clustering",
+  "algorithm": "KMeans",
+  "n_clusters": 6,
+  "feature_cols": [
+    "Age",
+    "Purchase Amount (USD)",
+    "Review Rating",
+    "Previous Purchases",
+    "Category",
+    "Subscription Status",
+    "Discount Applied"
+  ],
+  "num_cols": [
+    "Age",
+    "Purchase Amount (USD)",
+    "Review Rating",
+    "Previous Purchases"
+  ],
+  "cat_cols": [
+    "Category",
+    "Subscription Status",
+    "Discount Applied"
+  ],
+  "metrics": {
+    "silhouette_score": 0.13398090478345273,
+    "inertia": 13469.473729231777
+  },
+  "cluster_profiles": {
+    "0": {
+      "count": 683,
+      "share": 0.17512820512820512,
+      "top_category": "Clothing",
+      "mean_purchase_amount": 79.15226939970718,
+      "mean_previous_purchases": 25.070278184480234
+    },
+    "1": {
+      "count": 622,
+      "share": 0.1594871794871795,
+      "top_category": "Clothing",
+      "mean_purchase_amount": 39.744372990353696,
+      "mean_previous_purchases": 13.02572347266881
+    },
+    "2": {
+      "count": 774,
+      "share": 0.19846153846153847,
+      "top_category": "Clothing",
+      "mean_purchase_amount": 44.47803617571059,
+      "mean_previous_purchases": 30.838501291989665
+    },
+    "3": {
+      "count": 601,
+      "share": 0.1541025641025641,
+      "top_category": "Clothing",
+      "mean_purchase_amount": 66.10815307820299,
+      "mean_previous_purchases": 39.76206322795341
+    },
+    "4": {
+      "count": 628,
+      "share": 0.16102564102564101,
+      "top_category": "Clothing",
+      "mean_purchase_amount": 78.63375796178345,
+      "mean_previous_purchases": 14.03343949044586
+    },
+    "5": {
+      "count": 592,
+      "share": 0.1517948717948718,
+      "top_category": "Clothing",
+      "mean_purchase_amount": 51.95945945945946,
+      "mean_previous_purchases": 28.82939189189189
+    }
+  },
+  "train_rows": 3900
+}
